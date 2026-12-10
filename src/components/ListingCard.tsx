@@ -64,7 +64,7 @@ export function ListingCard({
           </span>
         </div>
         <p className="font-body text-body-md text-on-surface line-clamp-1">{listing.title}</p>
-        <p className="font-body text-body-sm text-on-surface-variant flex items-center gap-1">
+        <p className="font-body text-label-md text-on-surface-variant flex items-center gap-1">
           <span className="material-symbols-outlined text-[14px]" aria-hidden="true">
             location_on
           </span>
