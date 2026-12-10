@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="HyrDirekt.se">
+  <rect width="512" height="512" rx="108" fill="#0F4C5C"/>
+  <path d="M256 118L119 229V394H210V283H302V394H393V229L256 118Z" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
+  <circle cx="256" cy="219" r="27" fill="#D97706"/>
+</svg>
