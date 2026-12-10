@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getLang } from "@/lib/auth";
-import { CATEGORIES, CITIES, citySlug } from "@/lib/categories";
+import { CATEGORIES, CITIES } from "@/lib/categories";
 import { formatNumber } from "@/lib/format";
 import { getDict } from "@/lib/i18n";
 import {

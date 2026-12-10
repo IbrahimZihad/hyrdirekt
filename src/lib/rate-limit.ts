@@ -30,5 +30,8 @@ if (typeof setInterval !== "undefined") {
       if (now > entry.resetAt) buckets.delete(key);
     }
   }, 60_000);
-  if (typeof timer === "object" && "unref" in timer) timer.unref();
+  if (typeof timer === "object" && timer !== null) {
+    const handle = timer as unknown as { unref?: () => void };
+    handle.unref?.();
+  }
 }

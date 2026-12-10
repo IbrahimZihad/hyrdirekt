@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getSessionAdmin } from "@/lib/auth";
 import { AdminLoginForm } from "@/components/admin/AdminLoginForm";
@@ -36,9 +37,9 @@ export default async function AdminLoginPage() {
 
         <p className="font-body text-label-sm text-on-dark-slate-muted text-center">
           Tillbaka till{" "}
-          <a href="/" className="text-on-dark-slate hover:underline">
+          <Link href="/" className="text-on-dark-slate hover:underline">
             hyrdirekt.se
-          </a>
+          </Link>
         </p>
       </div>
     </div>
